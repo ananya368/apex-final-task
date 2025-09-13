@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Product Catalog</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container header-container">
+      <a href="#" class="logo">ProductHub</a>
+      <input type="search" id="searchInput" placeholder="Search products..." class="search-input" />
+      <select id="sortSelect" class="sort-select">
+        <option value="name">Name</option>
+        <option value="price-low">Price: Low to High</option>
+        <option value="price-high">Price: High to Low</option>
+        <option value="rating">Rating</option>
+      </select>
+      <div class="view-mode-toggle">
+        <button id="gridViewBtn" class="active" title="Grid View">Grid</button>
+        <button id="listViewBtn" title="List View">List</button>
+      </div>
+      <div class="cart-wishlist">
+        <button id="wishlistBtn" title="Wishlist">Wishlist (<span id="wishlistCount">0</span>)</button>
+        <button id="cartBtn" title="Cart">Cart (<span id="cartCount">0</span>)</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="container main-container">
+    <aside class="sidebar">
+      <h2>Categories</h2>
+      <div id="categoryButtons" class="category-buttons">
+        <!-- Category buttons inserted by JS -->
+      </div>
+      <h2>Price Range</h2>
+      <input type="range" id="priceRangeMin" min="0" max="1000" step="10" value="0" />
+      <input type="range" id="priceRangeMax" min="0" max="1000" step="10" value="1000" />
+      <div class="price-range-values">
+        <span id="priceMinValue">₹0</span> - <span id="priceMaxValue">₹1000</span>
+      </div>
+    </aside>
+
+    <main class="product-area">
+      <div id="productContainer" class="product-grid">
+        <!-- Products inserted by JS -->
+      </div>
+
+      <!-- Add modal or popup for cart and wishlist if needed -->
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
